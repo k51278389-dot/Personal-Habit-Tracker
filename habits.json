@@ -1,0 +1,39 @@
+{
+    "habits": [
+        {
+            "id": 1,
+            "name": "writing",
+            "category": "idk",
+            "created_at": "2026-12-11"
+        },
+        {
+            "id": 2,
+            "name": "football",
+            "category": "excercise",
+            "created_at": "2026-12-11"
+        },
+        {
+            "id": 4,
+            "name": "cricket",
+            "category": "play",
+            "created_at": "2026-12-11"
+        }
+    ],
+    "records": [
+        {
+            "habit_id": 1,
+            "date": "2026-12-11",
+            "completed": true
+        },
+        {
+            "habit_id": 2,
+            "date": "2026-12-11",
+            "completed": true
+        },
+        {
+            "habit_id": 4,
+            "date": "2026-12-11",
+            "completed": false
+        }
+    ]
+}
